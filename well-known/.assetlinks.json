@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.rimrmadan4_pixel.twa",
+    "sha256_cert_fingerprints": ["36:2B:F6:1C:90:9E:1E:10:6C:A3:8F:0D:F6:97:49:3B:71:8B:B2:E2:C4:89:C6:38:6F:DD:E0:96:CC:AB:15:C6"]
+  }
+}]
