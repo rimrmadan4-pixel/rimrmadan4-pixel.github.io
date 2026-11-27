@@ -3,6 +3,6 @@
   "target": {
     "namespace": "android_app",
     "package_name": "io.github.rimrmadan4_pixel.twa",
-    "sha256_cert_fingerprints": ["36:2B:F6:1C:90:9E:1E:10:6C:A3:8F:0D:F6:97:49:3B:71:8B:B2:E2:C4:89:C6:38:6F:DD:E0:96:CC:AB:15:C6"]
+    "sha256_cert_fingerprints": ["03:30:AD:84:7D:E2:14:6D:B0:6B:C8:72:04:39:F6:5F:9B:19:22:20:CE:17:CC:69:DF:BC:22:90:C2:11:30:5A"]
   }
 }]
